@@ -27,7 +27,7 @@ def interpret_67(code):
 
         i += 1
 
-    print(''.join(output))
+    print(''.join(output), '\n')
 
 def run_file(path):
     with open(path, "r") as f:

@@ -5,7 +5,17 @@
 ### how to use
 1. download the program
 2. open a file in the folder with the .67 file extension
-3. run ```python3 main.py``` in the terminal to run the .67 file
+3. run 
+    ```bash
+    python3 main.py
+    ``` 
+    in the terminal to run the .67 file
+
+note: 
+- the .67 files are automatically detected and runned
+- the .67 files are ran in alphabetical order
+- hello.67 is a test file for testing that prints ```HELLO WORLD```
+
 
 
 ## grammar rules for 67:
